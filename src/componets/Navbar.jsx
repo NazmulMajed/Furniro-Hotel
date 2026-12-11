@@ -40,7 +40,7 @@ const Navbar = () => {
           <div className="flex shrink-0 items-center">
             <Link to="/" className="flex items-center gap-2">
               <img
-                src="/images/Meubel House_Logos-05.png"
+                src="images/Meubel House_Logos-05.png"
                 className="h-[45px] w-auto"
                 alt="Funiro logo"
               />
