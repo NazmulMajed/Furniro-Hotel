@@ -2,65 +2,52 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import Navbar from "./components/Navbar";
-import Home from "./components/home/Home";
-import About from "./components/about/About";
-import PageError from "./components/shared/PageError";
-import Shop from "./components/shop/Shop";
-import ShowShop from "./components/shop/ShowShop";
-import Portfolio from "./components/portfolio/Portfolio";
-import { HiOutlineBars3BottomLeft } from "react-icons/hi2";
-import { SiNginx } from "react-icons/si";
+import Navbar from "./componets/Navbar";
+import Home from "./componets/home/Home";
+import About from "./componets/about/About";
+import PageError from "./componets/shared/PageError";
+import Shop from "./componets/shop/Shop";
+import HotelRoom from "./componets/HotelRoom";
+import ShowShop from "./componets/shop/ShowShop";
+import NewArrival from "./componets/NewArrival";
+import SignIn from "./componets/SignIn";
+import Contact from "./componets/contact/Contact";
 
-const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <Navbar />, // Common layout
-    children: [
-      {
-        path: "/",
-        element: <Home />, // Home page
-      },
-      {
-        path: "/portfolio",
-        element: <Portfolio />, // Portfolio page
-      },
-      {
-        path: "/about",
-        element: <About />, // About page
-      },
-      {
-        path: "/shop",
-        element: <Shop />, // Shop page
-      },
-      {
-        path: "/shop show",
-        element: <ShowShop />, // ShowShop subpage
-      },
-      {
-        path: "/hotelroom",
-        element: <HotelRoom />, // ShowShop subpage
-      },
-      {
-        path: "/newarrival",
-        element: <NewArrival />,
-        // ShowShop subpage
-      },
-      {
-        path: "/signin",
-        element: <SignIn />,
-        // ShowShop subpage
-      },
-    ],
-  },
-  {
-    path: "*",
-    element: <PageError />, // 404 or Page Not Found
-  },
-]);
+import Portfolio from "./componets/portfolio/Portfolio";
+
+// import { HiOutlineBars3BottomLeft } from "react-icons/hi2";
+// import { SiNginx } from "react-icons/si";
+
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <Navbar />,
+      children: [
+        { path: "/", element: <Home /> },
+        { path: "/portfolio", element: <Portfolio /> },
+        { path: "/about", element: <About /> },
+        { path: "/shop", element: <Shop /> },
+        { path: "/shop show", element: <ShowShop /> },
+        { path: "/hotelroom", element: <HotelRoom /> },
+        { path: "/newarrival", element: <NewArrival /> },
+        { path: "/contact", element: <Contact /> },
+        { path: "/signin", element: <SignIn /> },
+        
+      ],
+    },
+    {
+      path: "*",
+      element: <PageError />,
+    },
+  ]
+);
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <RouterProvider
+      router={router}
+      future={{ v7_startTransition: true }}
+    />
   </StrictMode>
 );

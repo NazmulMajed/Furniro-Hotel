@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import ShowShop from "./ShowShop";
+import { Award, ShieldCheck, Truck, Headset } from "lucide-react";
 
 const Shop = () => {
   const [shops, setShops] = useState([]);
@@ -17,12 +18,19 @@ const Shop = () => {
         <img src="/src/assets/Rectangle 1.png" alt="" />
         <img className="" src="/src/assets/Group 63.png" alt="" />
       </div>
-      <div className=" absolute top-[200px] left-[700px]">
-        <h2 className=" font-[500] text-[42px]">Shop</h2>
-        <p>
-          <span className="font-[500] text-[16px] ">Home </span>
-          &gt;
-          <span className="font-[300] text-[16px] ">Shop</span>{" "}
+      <div className="absolute left-1/2 top-[100px] -translate-x-1/2 text-center">
+        <h2 className="text-[42px] font-medium">Shop</h2>
+
+        <p className="text-[16px]">
+          <NavLink to="/" className="font-medium hover:text-[#B88E2F]">
+            Home
+          </NavLink>
+
+          <span className="mx-2">&gt;</span>
+
+          <NavLink to="/shop" className="font-light hover:text-[#B88E2F]">
+            Shop
+          </NavLink>
         </p>
       </div>
 
@@ -31,7 +39,14 @@ const Shop = () => {
           <ShowShop key={shop.id} shop={shop}></ShowShop>
         ))}
         <Link to="/addToCard">
-          <button>Add To Card</button>
+          
+<button
+  type="button"
+  className="w-full border-2 border-[#B88E2F] bg-white px-6 py-3 text-base font-semibold text-[#B88E2F] transition-all duration-300 hover:bg-[#B88E2F] hover:text-white hover:shadow-lg active:scale-95"
+>
+  Add To Cart
+</button>
+
         </Link>
       </div>
       <div className="text-center py-8 mb-14 ">
@@ -49,56 +64,63 @@ const Shop = () => {
         </button>
       </div>
 
-      <div className="w-[1440px] h-[190px] bg-[#FAF3EA] justify-between flex p-16">
-        {/* 1 */}
-        <div className="flex gap-3">
+    <div className="w-full bg-[#FAF3EA] px-5 py-10 sm:px-8 lg:px-12">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+        {/* 1. High Quality */}
+        <div className="flex items-center gap-4 rounded-lg p-4 transition duration-300 hover:bg-white hover:shadow-md">
+          <Award size={48} strokeWidth={1.7} className="shrink-0 text-[#B88E2F]" />
           <div>
-            <img src="/src/assets/Vector (1).png" alt="" />
-          </div>
-          <div>
-            <h2 className="font-semibold text-2xl">High Quality</h2>
-            <p className="font-normal crafted from top materials ">
-              crafted from top materials
+            <h2 className="text-lg font-semibold text-[#242424] sm:text-xl">
+              High Quality
+            </h2>
+            <p className="mt-1 text-sm text-[#898989]">
+              Crafted from top materials
             </p>
           </div>
         </div>
-        {/* 2 */}
-        <div className="flex gap-3">
+
+        {/* 2. Warranty Protection */}
+        <div className="flex items-center gap-4 rounded-lg p-4 transition duration-300 hover:bg-white hover:shadow-md">
+          <ShieldCheck size={48} strokeWidth={1.7} className="shrink-0 text-[#B88E2F]" />
           <div>
-            <img src="/src/assets/Vector (2).png" alt="" />
-          </div>
-          <div>
-            <h2 className="font-semibold text-2xl">Warranty Protection</h2>
-            <p className="font-normal crafted from top materials ">
+            <h2 className="text-lg font-semibold text-[#242424] sm:text-xl">
+              Warranty Protection
+            </h2>
+            <p className="mt-1 text-sm text-[#898989]">
               Over 2 years
             </p>
           </div>
         </div>
-        {/* 3 */}
-        <div className="flex gap-3">
+
+        {/* 3. Free Shipping */}
+        <div className="flex items-center gap-4 rounded-lg p-4 transition duration-300 hover:bg-white hover:shadow-md">
+          <Truck size={48} strokeWidth={1.7} className="shrink-0 text-[#B88E2F]" />
           <div>
-            <img src="/src/assets/Vector (3).png" alt="" />
-          </div>
-          <div>
-            <h2 className="font-semibold text-2xl">Free Shipping</h2>
-            <p className="font-normal crafted from top materials ">
+            <h2 className="text-lg font-semibold text-[#242424] sm:text-xl">
+              Free Shipping
+            </h2>
+            <p className="mt-1 text-sm text-[#898989]">
               Order over 150 $
             </p>
           </div>
         </div>
-        {/* 4 */}
-        <div className="flex gap-3">
+
+        {/* 4. 24/7 Support */}
+        <div className="flex items-center gap-4 rounded-lg p-4 transition duration-300 hover:bg-white hover:shadow-md">
+          <Headset size={48} strokeWidth={1.7} className="shrink-0 text-[#B88E2F]" />
           <div>
-            <img src="/src/assets/Vector (4).png" alt="" />
-          </div>
-          <div>
-            <h2 className="font-semibold text-2xl">24 / 7 Support</h2>
-            <p className="font-normal crafted from top materials ">
+            <h2 className="text-lg font-semibold text-[#242424] sm:text-xl">
+              24 / 7 Support
+            </h2>
+            <p className="mt-1 text-sm text-[#898989]">
               Dedicated support
             </p>
           </div>
         </div>
+
       </div>
+    </div>
     </div>
   );
 };

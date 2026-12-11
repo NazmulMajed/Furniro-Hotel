@@ -2,14 +2,14 @@
   {
     "id": 1,
     "image": "https://i.ibb.co.com/GR59zsx/image-2.png",
-    "title": "Syltherine",
+    "title": "Syltherine-Winter",
     "description": "Stylish cafe chair",
     "price": " 2.5000.000"
   },
   {
     "id": 2,
     "image": "https://i.ibb.co.com/xCfMrq6/image-8.png",
-    "title": "Leviosa",
+    "title": "Leviosa-Kids",
     "description": "Stylish cafe chair",
     "price": "2.500.000"
   },
@@ -23,21 +23,21 @@
   {
     "id": 4,
     "image": "https://i.ibb.co.com/51LVfk3/image-6.png",
-    "title": "Respira",
+    "title": "Respira-Summer",
     "description": "Outdoor bar table and stool.",
     "price": "500.000"
   },
   {
     "id": 5,
     "image": "https://i.ibb.co.com/GR59zsx/image-2.png",
-    "title": "Syltherine",
+    "title": "Syltherine-Summer",
     "description": "Stylish cafe chair",
     "price": " 2.5000.000"
   },
   {
     "id": 6,
     "image": "https://i.ibb.co.com/xCfMrq6/image-8.png",
-    "title": "Leviosa",
+    "title": "Leviosa-Summer",
     "description": "Stylish cafe chair",
     "price": "2.500.000"
   },
@@ -51,14 +51,14 @@
   {
     "id": 8,
     "image": "https://i.ibb.co.com/51LVfk3/image-6.png",
-    "title": "Respira",
+    "title": "Respira-Smooth",
     "description": "Outdoor bar table and stool.",
     "price": "500.000"
   },
   {
     "id": 9,
     "image": "https://i.ibb.co.com/GR59zsx/image-2.png",
-    "title": "Syltherine",
+    "title": "Syltherine-Smooth",
     "description": "Stylish cafe chair",
     "price": " 2.5000.000"
   },
@@ -79,21 +79,21 @@
   {
     "id": 12,
     "image": "https://i.ibb.co.com/51LVfk3/image-6.png",
-    "title": "Respira",
+    "title": "Respira-Winter",
     "description": "Outdoor bar table and stool.",
     "price": "500.000"
   },
   {
     "id": 13,
     "image": "https://i.ibb.co.com/GR59zsx/image-2.png",
-    "title": "Syltherine",
+    "title": "Syltherine-Kids",
     "description": "Stylish cafe chair",
     "price": " 2.5000.000"
   },
   {
     "id": 14,
     "image": "https://i.ibb.co.com/xCfMrq6/image-8.png",
-    "title": "Leviosa",
+    "title": "Leviosa-Cool",
     "description": "Stylish cafe chair",
     "price": "2.500.000"
   },
@@ -107,7 +107,7 @@
   {
     "id": 16,
     "image": "https://i.ibb.co.com/51LVfk3/image-6.png",
-    "title": "Respira",
+    "title": "Respira-Kids",
     "description": "Outdoor bar table and stool.",
     "price": "500.000"
   }

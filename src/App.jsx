@@ -1,6 +1,7 @@
 import React from "react";
 import Header from "./componets/home/Header";
-import Portfolio from "./componets/portfolio/Portfolio";
+import Portfolio from "./componets/Portfolio";
+import ImageShow from "./componets/home/ImageShow";
 
 const App = () => {
   return (

@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import ProductCart from "./ProductCart";
+import { NavLink } from "react-router-dom";
 
 const Product = () => {
   const [products, setProducts] = useState([]);
@@ -11,32 +12,31 @@ const Product = () => {
   }, []);
 
   return (
-    <div className="w-[1300px] mx-auto">
-      <h2
-        className="text-[40px] font-[700px] text-[#3A3A3A] text-center
-          items-center py-5"
-      >
-        Our Products{" "}
-      </h2>
+    <div className="mx-auto w-full max-w-[1300px] px-4">
+      <button
+  className="w-full py-5 text-center text-[40px] font-bold text-[#3A3A3A]
+  hover:shadow-lg hover:shadow-gray-400
+  transition-shadow duration-300 cursor-pointer"
+>
+  Our Products
+</button>
 
-      <div className=" w-[1300px] mx-auto  grid grid-cols-4">
+      <div className="mx-auto grid grid-cols-1 justify-items-center gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {products.map((product) => (
-          <ProductCart key={product.id} product={product}></ProductCart>
+          <ProductCart key={product.id} product={product} />
         ))}
       </div>
 
       <div className="text-center py-5">
-        <button>
-          <NavLink
-            to="/shop"
-            className="w-[245px] h-[48px] bg-[#FFFFFF] border border-[#B88E2F] flex items-center justify-center rounded text-center "
-          >
-            Show All
-          </NavLink>
-        </button>
+        <NavLink
+          to="/shop"
+          className="mx-auto flex h-[48px] w-[245px] items-center justify-center rounded border border-[#B88E2F] bg-white text-center"
+        >
+          Show All
+        </NavLink>
       </div>
     </div>
   );
 };
 
-export default OurProduct;
+export default Product;
